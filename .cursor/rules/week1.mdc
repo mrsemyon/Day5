@@ -1,0 +1,12 @@
+---
+description: Базовые правила проекта Week 1
+alwaysApply: true
+---
+
+# Week 1
+
+- Отвечай на русском языке
+- Python 3.12, type hints, docstrings для публичных функций
+- Зависимости — в `requirements.txt` или `pyproject.toml` внутри соответствующего `day-N/`
+- Секреты только через `.env` (не коммитить)
+- Материалы курса: `C:\Users\Ruslan\Documents\AI\s21\`
